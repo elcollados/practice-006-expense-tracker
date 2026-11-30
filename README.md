@@ -2,6 +2,8 @@
 
 A simple web app to record daily expenses, built with plain HTML, CSS, and JavaScript.
 
+- link here: https://elcollados.github.io/practice-006-expense-tracker/
+
 ## Features
 
 - Add an expense with a title, amount, and category (Food, Transport, Bills)
